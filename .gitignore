@@ -1,0 +1,14 @@
+# Données (ne pas publier)
+data/
+
+# Sorties générées
+resultats/
+events/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
